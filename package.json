@@ -1,0 +1,10 @@
+{
+  "name": "zkmcp",
+  "private": true,
+  "description": "zkMCP prototype: proof-carrying authorization of delegated MCP tool calls",
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "0.7.6"
+  }
+}

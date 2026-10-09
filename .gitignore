@@ -1,0 +1,21 @@
+# Private keys and generated payloads (regenerate with the scripts)
+pipeline/keys/
+pipeline/out/
+pipeline/bench_tmp/
+pipeline/bench_results.json
+pipeline/memory_bench_results.json
+
+# Circuit build intermediates (prebuilt wasm, zkey and vk are committed)
+circuits/build/*.ptau
+circuits/build/*.r1cs
+circuits/build/*.sym
+circuits/build/*.wtns
+circuits/build/predicate_0000.zkey
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

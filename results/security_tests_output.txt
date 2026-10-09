@@ -1,0 +1,25 @@
+==============================================================================================================
+[PASS] T1 replay                    baseline  expected ['ACCEPT', 'REJECT']
+         ACCEPT → REJECT (nonce replay)
+[PASS] T1 replay                    zkMCP     expected ['ACCEPT', 'REJECT']
+         ACCEPT → REJECT (nonce replay)
+[PASS] T2 wrong aud                 baseline  expected ['REJECT']
+         REJECT (sub or KB-JWT verification: Invalid audience in KB-JWT)
+[PASS] T2 wrong aud                 zkMCP     expected ['REJECT']
+         REJECT (sub or KB-JWT verification: Invalid audience in KB-JWT)
+[PASS] T3 unissued nonce            baseline  expected ['REJECT']
+         REJECT (nonce was not issued by this server)
+[PASS] T3 unissued nonce            zkMCP     expected ['REJECT']
+         REJECT (nonce was not issued by this server)
+[PASS] T4 forged root disclosure    baseline  expected ['REJECT']
+         REJECT (original credential: disclosure not committed in Issuer-signed _sd)
+[PASS] T4 forged root disclosure    zkMCP     expected ['REJECT']
+         REJECT (original credential: disclosure not committed in Issuer-signed _sd)
+[PASS] T5 argument swap             baseline  expected ['REJECT']
+         REJECT (sub or KB-JWT verification: Invalid nonce in KB-JWT)
+[PASS] T5 argument swap             zkMCP     expected ['REJECT']
+         REJECT (sub or KB-JWT verification: Invalid nonce in KB-JWT)
+[PASS] T6 forged witness            zkMCP     expected ['REJECT']
+         REJECT (public matching failed: hash_allowed_ops mismatch (forged allowed_ops?))
+==============================================================================================================
+11 / 11 not failing
